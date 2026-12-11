@@ -23,7 +23,7 @@ Python · Machine Learning · Deep Learning · Generative AI · AI Agents · Fas
 
 ## Connect
 
-- LinkedIn: https://www.linkedin.com/in/abdelrahman-yasser-abouzoor-6207623b6
+- LinkedIn: https://www.linkedin.com/in/abdelrahman-abouzoor
 - Location: Doha, Qatar
 - Languages: Arabic (native) · English (professional)
 
