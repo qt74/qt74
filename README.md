@@ -12,9 +12,9 @@ Fourth-year Artificial Intelligence student building practical AI systems across
 
 ## Featured Projects
 
-- **Personal AI OS** — specialized AI agents with real task-state status, approval-gated actions, editable memory, cost/audit logs, bilingual EN/AR dashboard (Python, SQLite, Docker)
-- **URAdvisor** — Qatar mobile-plan advisor that compares telecom plans and recommends the best fit (React, TypeScript)
-- **Matla (مَطْلَع)** — free, private, bilingual career-guidance web app with a RIASEC assessment; no data leaves the device
+- **[Personal AI OS](https://github.com/qt74/personal-ai-agent-)** — specialized AI agents with real task-state status, approval-gated actions, editable memory, cost/audit logs, bilingual EN/AR dashboard (Python, SQLite, Docker)
+- **[URAdvisor](https://github.com/qt74/uradvisor)** — Qatar mobile-plan advisor that compares telecom plans and recommends the best fit (React, TypeScript)
+- **[Matla (مَطْلَع)](https://github.com/qt74/hackathon-project-)** — free, private, bilingual career-guidance web app with a RIASEC assessment; no data leaves the device
 - **AeroScan** — passive airborne Wi-Fi mapping with anonymized heat maps and AI signal prediction with uncertainty
 
 ## Tech Stack
@@ -23,7 +23,7 @@ Python · Machine Learning · Deep Learning · Generative AI · AI Agents · Fas
 
 ## Connect
 
-- LinkedIn: https://www.linkedin.com/in/abdelrahman-abouzoor
+- LinkedIn: [abdelrahman-abouzoor](https://www.linkedin.com/in/abdelrahman-abouzoor)
 - Location: Doha, Qatar
 - Languages: Arabic (native) · English (professional)
 
